@@ -1,0 +1,54 @@
+B6-1 V5 README/영상 공통 시연 명령어 (Windows PowerShell)
+각 줄은 VS Code의 B6-1 프로젝트 폴더에서 실행합니다.
+모든 SQL은 원본 파일을 읽어 임시 메모리 DB에서 실행합니다.
+
+[준비 확인]
+Get-Location
+Test-Path .\schema.sql
+Test-Path .\docs\demo.py
+py --version
+
+[01:40 테이블 4개/데이터 40건]
+py docs/demo.py schema
+
+[03:36 제약조건·FK]
+py docs/demo.py rules
+py docs/demo.py fk
+py docs/demo.py fkoff
+
+[05:04 기본 조회]
+py docs/demo.py q01
+py docs/demo.py q03
+py docs/demo.py q04
+
+[05:40 JOIN]
+py docs/demo.py join
+py docs/demo.py q08
+py docs/demo.py compare
+
+[06:41 GROUP BY]
+py docs/demo.py q09
+py docs/demo.py q10
+py docs/demo.py q11
+
+[07:21 서브쿼리]
+py docs/demo.py q12
+
+[08:02 수정·삭제·INDEX]
+py docs/demo.py q13
+py docs/demo.py q14
+py docs/demo.py unsafe
+py docs/demo.py q15
+
+[09:25 보너스 SQL]
+py docs/demo.py report
+
+[09:54 전체 SQL 결과 검수]
+py docs/demo.py
+git status --short
+
+[오류 입력 검증]
+py docs/demo.py not-a-command
+$LASTEXITCODE
+
+주의: 영상은 설명용 애니메이션이며, 실제 출력은 위 명령으로 확인합니다.

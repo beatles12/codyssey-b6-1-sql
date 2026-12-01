@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 456" width="1200" height="456" role="img" aria-label="엑셀 한 장에 반복해 적는 방식과 테이블을 나눠 번호로 연결하는 DB 방식 비교">
+<defs><style>
+text{font-family:Pretendard,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR',sans-serif}
+.m{font-family:Consolas,'D2Coding','Cascadia Mono','Noto Sans Mono CJK KR',monospace}
+.h{font-size:18px;font-weight:800;fill:#15324a}
+.t{font-size:14px;fill:#4b647a}
+.s{font-size:14px;font-weight:700}
+.flow{stroke-dasharray:9 7;animation:dash 1.1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-16}}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+</style>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8aa1b5"/></marker>
+<marker id="ahw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fe3d6"/></marker>
+</defs>
+<rect x="1" y="1" width="1198" height="454" rx="22" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<text x="36" y="48" font-size="21" fill="#15324a" font-weight="800" text-anchor="start">엑셀 한 장 vs 서랍 여러 개</text><text x="1164" y="48" font-size="14" fill="#4b647a" font-weight="400" text-anchor="end">차이는 데이터 양이 아니라 '관계를 지키느냐'</text>
+<rect x="36" y="72" width="548" height="360" rx="16" fill="#fafbfc" stroke="#d7e2eb" stroke-width="1.5" />
+<text x="56" y="104" font-size="18" fill="#15324a" font-weight="800" text-anchor="start">엑셀 한 장에 모두 적으면 (가상 예시)</text>
+<rect x="56" y="122" width="92" height="30" rx="0" fill="#e9eef3" stroke="none" stroke-width="0" />
+<text x="64" y="142" font-size="13" fill="#33506a" font-weight="700" text-anchor="start">날짜</text>
+<rect x="148" y="122" width="66" height="30" rx="0" fill="#e9eef3" stroke="none" stroke-width="0" />
+<text x="156" y="142" font-size="13" fill="#33506a" font-weight="700" text-anchor="start">회원</text>
+<rect x="214" y="122" width="170" height="30" rx="0" fill="#e9eef3" stroke="none" stroke-width="0" />
+<text x="222" y="142" font-size="13" fill="#33506a" font-weight="700" text-anchor="start">이메일</text>
+<rect x="384" y="122" width="64" height="30" rx="0" fill="#e9eef3" stroke="none" stroke-width="0" />
+<text x="392" y="142" font-size="13" fill="#33506a" font-weight="700" text-anchor="start">분류</text>
+<rect x="448" y="122" width="82" height="30" rx="0" fill="#e9eef3" stroke="none" stroke-width="0" />
+<text x="456" y="142" font-size="13" fill="#33506a" font-weight="700" text-anchor="start">금액</text>
+<rect x="56" y="152" width="92" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="64" y="173" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">11-03</text>
+<rect x="148" y="152" width="66" height="32" fill="#fff6e5" stroke="#e1e7ee"/>
+<text x="156" y="173" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">회원01</text>
+<rect x="214" y="152" width="170" height="32" fill="#fff6e5" stroke="#e1e7ee"/>
+<text x="222" y="173" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">test01@example.com</text>
+<rect x="384" y="152" width="64" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="392" y="173" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">식비</text>
+<rect x="448" y="152" width="82" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="456" y="173" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">12,000</text>
+<rect x="56" y="184" width="92" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="64" y="205" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">11-04</text>
+<rect x="148" y="184" width="66" height="32" fill="#fff6e5" stroke="#e1e7ee"/>
+<text x="156" y="205" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">회원01</text>
+<rect x="214" y="184" width="170" height="32" fill="#fff6e5" stroke="#e1e7ee"/>
+<text x="222" y="205" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">test01@example.com</text>
+<rect x="384" y="184" width="64" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="392" y="205" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">카페</text>
+<rect x="448" y="184" width="82" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="456" y="205" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">5,500</text>
+<rect x="56" y="216" width="92" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="64" y="237" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">11-05</text>
+<rect x="148" y="216" width="66" height="32" fill="#fff6e5" stroke="#e1e7ee"/>
+<text x="156" y="237" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">회원01</text>
+<rect x="214" y="216" width="170" height="32" fill="#fff6e5" stroke="#e1e7ee"/>
+<text x="222" y="237" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">test01@example.com</text>
+<rect x="384" y="216" width="64" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="392" y="237" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">교통비</text>
+<rect x="448" y="216" width="82" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="456" y="237" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">1,500</text>
+<rect x="56" y="248" width="92" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="64" y="269" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">11-18</text>
+<rect x="148" y="248" width="66" height="32" fill="#fff6e5" stroke="#e1e7ee"/>
+<text x="156" y="269" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">회원01</text>
+<rect x="214" y="248" width="170" height="32" fill="#fff6e5" stroke="#e1e7ee"/>
+<text x="222" y="269" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">test01@example.com</text>
+<rect x="384" y="248" width="64" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="392" y="269" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">식비</text>
+<rect x="448" y="248" width="82" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="456" y="269" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">18,000</text>
+<rect x="56" y="280" width="92" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="64" y="301" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">11-21</text>
+<rect x="148" y="280" width="66" height="32" fill="#fff6e5" stroke="#e1e7ee"/>
+<text x="156" y="301" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">회원01</text>
+<rect x="214" y="280" width="170" height="32" fill="#fdecea" stroke="#e1e7ee"/>
+<text x="222" y="301" font-size="12.5" fill="#a8302a" font-weight="700" text-anchor="start" class="m">test01@exmple.com</text>
+<rect x="384" y="280" width="64" height="32" fill="#fdecea" stroke="#e1e7ee"/>
+<text x="392" y="301" font-size="12.5" fill="#a8302a" font-weight="700" text-anchor="start">식 비</text>
+<rect x="448" y="280" width="82" height="32" fill="#fff" stroke="#e1e7ee"/>
+<text x="456" y="301" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start">9,000</text>
+<rect x="56" y="330" width="18" height="14" rx="2" fill="#fff6e5" stroke="#e1e7ee" stroke-width="1.5" />
+<text x="80" y="342" font-size="13" fill="#4b647a" font-weight="400" text-anchor="start">같은 내용을 줄마다 반복</text>
+<rect x="250" y="330" width="18" height="14" rx="2" fill="#fdecea" stroke="#e1e7ee" stroke-width="1.5" />
+<text x="274" y="342" font-size="13" fill="#a8302a" font-weight="400" text-anchor="start">한 글자 실수 → 다른 사람·다른 분류처럼 보임</text>
+<text x="56" y="380" font-size="14.5" fill="#33506a" font-weight="700" text-anchor="start">이메일이 바뀌면 다섯 줄을 모두 고쳐야 하고,</text>
+<text x="56" y="404" font-size="14.5" fill="#33506a" font-weight="700" text-anchor="start">한 줄만 놓쳐도 같은 사람이 두 사람처럼 집계됩니다.</text>
+<rect x="612" y="72" width="552" height="360" rx="16" fill="#f2faf8" stroke="#139a8f" stroke-width="2.5" />
+<text x="632" y="104" font-size="18" fill="#15324a" font-weight="800" text-anchor="start">DB는 서랍을 나누고 번호로 잇습니다</text>
+<rect x="632" y="120" width="250" height="52" rx="10" fill="#eaf1fd" stroke="#2f6fde" stroke-width="2" />
+<text x="644" y="140" font-size="14" fill="#1d4fa8" font-weight="800" text-anchor="start" class="m">members  (1줄)</text>
+<text x="644" y="166" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">1 | 회원01 | test01@example.com</text>
+<rect x="632" y="194" width="250" height="76" rx="10" fill="#e7f6ee" stroke="#1a9f62" stroke-width="2" />
+<text x="644" y="214" font-size="14" fill="#12704a" font-weight="800" text-anchor="start" class="m">categories</text>
+<text x="644" y="240" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">1 식비 · 2 교통비</text>
+<text x="644" y="264" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">3 카페 · 9 급여 …</text>
+<rect x="900" y="120" width="264" height="148" rx="10" fill="#f1edfd" stroke="#7c4dff" stroke-width="2" />
+<text x="912" y="140" font-size="14" fill="#4f37a3" font-weight="800" text-anchor="start" class="m">transactions</text>
+<text x="912" y="166" font-size="12.5" fill="#15324a" font-weight="700" text-anchor="start" class="m">id</text>
+<text x="952" y="166" font-size="12.5" fill="#15324a" font-weight="700" text-anchor="start" class="m">member</text>
+<text x="1022" y="166" font-size="12.5" fill="#15324a" font-weight="700" text-anchor="start" class="m">category</text>
+<text x="1112" y="166" font-size="12.5" fill="#15324a" font-weight="700" text-anchor="start" class="m">amount</text>
+<text x="912" y="190" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">1</text>
+<text x="952" y="190" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">1</text>
+<text x="1022" y="190" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">1</text>
+<text x="1112" y="190" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">12000</text>
+<text x="912" y="214" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">2</text>
+<text x="952" y="214" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">1</text>
+<text x="1022" y="214" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">3</text>
+<text x="1112" y="214" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">5500</text>
+<text x="912" y="238" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">3</text>
+<text x="952" y="238" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">1</text>
+<text x="1022" y="238" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">2</text>
+<text x="1112" y="238" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">1500</text>
+<text x="912" y="262" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">5</text>
+<text x="952" y="262" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">1</text>
+<text x="1022" y="262" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">1</text>
+<text x="1112" y="262" font-size="12.5" fill="#33506a" font-weight="400" text-anchor="start" class="m">18000</text>
+<path d="M882 140 C890 140 892 175 900 175" stroke="#2f6fde" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<path d="M882 222 C890 222 892 200 900 198" stroke="#1a9f62" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="632" y="300" width="512" height="112" rx="12" fill="#fff" stroke="#cfe7e3" stroke-width="1.5" />
+<text x="652" y="330" font-size="14.5" fill="#0f6f66" font-weight="700" text-anchor="start">✔ 이메일이 바뀌면 members 1줄만 고치면 끝</text>
+<text x="652" y="358" font-size="14.5" fill="#0f6f66" font-weight="700" text-anchor="start">✔ 분류는 번호(1=식비)로만 적으니 철자 실수가 없음</text>
+<text x="652" y="386" font-size="14.5" fill="#0f6f66" font-weight="700" text-anchor="start">✔ 없는 회원 번호(999)는 DB가 저장을 거절</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img" aria-label="제약조건 검사: NOT NULL, UNIQUE, CHECK, FK 위반 입력이 실제로 거절되는 모습">
+<defs><style>
+text{font-family:Pretendard,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR',sans-serif}
+.m{font-family:Consolas,'D2Coding','Cascadia Mono','Noto Sans Mono CJK KR',monospace}
+.h{font-size:18px;font-weight:800;fill:#15324a}
+.t{font-size:14px;fill:#4b647a}
+.s{font-size:14px;font-weight:700}
+.flow{stroke-dasharray:9 7;animation:dash 1.1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-16}}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+</style>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8aa1b5"/></marker>
+<marker id="ahw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fe3d6"/></marker>
+</defs>
+<rect x="1" y="1" width="1198" height="448" rx="22" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<text x="36" y="48" font-size="21" fill="#15324a" font-weight="800" text-anchor="start">입구 검사대: 잘못된 줄은 DB가 직접 막습니다</text><text x="1164" y="48" font-size="14" fill="#4b647a" font-weight="400" text-anchor="end">메모리 DB에서 일부러 넣어 본 실제 결과</text>
+<rect x="36" y="78" width="420" height="52" rx="12" fill="#fafbfc" stroke="#d7e2eb" stroke-width="1.5" />
+<text x="54" y="100" font-size="14.5" fill="#15324a" font-weight="800" text-anchor="start">이름 없이 회원 추가</text>
+<text x="54" y="120" font-size="12.5" fill="#4b647a" font-weight="400" text-anchor="start" class="m">name = NULL</text>
+<path d="M462 104 L540 104" stroke="#d1453b" stroke-width="2.5" fill="none" class="flow" marker-end="url(#ah)"/>
+<rect x="548" y="84" width="104" height="40" rx="20" fill="#d1453b" stroke="none" stroke-width="1.5" />
+<text x="600" y="110" font-size="15" fill="#fff" font-weight="800" text-anchor="middle">NOT NULL</text>
+<path d="M656 104 L700 104" stroke="#d1453b" stroke-width="2" fill="none"/>
+<rect x="704" y="78" width="460" height="52" rx="12" fill="#fdecea" stroke="#f2b8b3" stroke-width="1.5" />
+<text x="722" y="100" font-size="13" fill="#a8302a" font-weight="800" text-anchor="start">✖ 저장 거절</text>
+<text x="722" y="120" font-size="13" fill="#a8302a" font-weight="700" text-anchor="start" class="m">NOT NULL constraint failed: members.name</text>
+<rect x="36" y="144" width="420" height="52" rx="12" fill="#fafbfc" stroke="#d7e2eb" stroke-width="1.5" />
+<text x="54" y="166" font-size="14.5" fill="#15324a" font-weight="800" text-anchor="start">이미 있는 이메일로 회원 추가</text>
+<text x="54" y="186" font-size="12.5" fill="#4b647a" font-weight="400" text-anchor="start" class="m">test01@example.com</text>
+<path d="M462 170 L540 170" stroke="#d1453b" stroke-width="2.5" fill="none" class="flow" marker-end="url(#ah)"/>
+<rect x="548" y="150" width="104" height="40" rx="20" fill="#d1453b" stroke="none" stroke-width="1.5" />
+<text x="600" y="176" font-size="15" fill="#fff" font-weight="800" text-anchor="middle">UNIQUE</text>
+<path d="M656 170 L700 170" stroke="#d1453b" stroke-width="2" fill="none"/>
+<rect x="704" y="144" width="460" height="52" rx="12" fill="#fdecea" stroke="#f2b8b3" stroke-width="1.5" />
+<text x="722" y="166" font-size="13" fill="#a8302a" font-weight="800" text-anchor="start">✖ 저장 거절</text>
+<text x="722" y="186" font-size="13" fill="#a8302a" font-weight="700" text-anchor="start" class="m">UNIQUE constraint failed: members.email</text>
+<rect x="36" y="210" width="420" height="52" rx="12" fill="#fafbfc" stroke="#d7e2eb" stroke-width="1.5" />
+<text x="54" y="232" font-size="14.5" fill="#15324a" font-weight="800" text-anchor="start">금액 -500원 거래</text>
+<text x="54" y="252" font-size="12.5" fill="#4b647a" font-weight="400" text-anchor="start" class="m">amount = -500</text>
+<path d="M462 236 L540 236" stroke="#d1453b" stroke-width="2.5" fill="none" class="flow" marker-end="url(#ah)"/>
+<rect x="548" y="216" width="104" height="40" rx="20" fill="#d1453b" stroke="none" stroke-width="1.5" />
+<text x="600" y="242" font-size="15" fill="#fff" font-weight="800" text-anchor="middle">CHECK</text>
+<path d="M656 236 L700 236" stroke="#d1453b" stroke-width="2" fill="none"/>
+<rect x="704" y="210" width="460" height="52" rx="12" fill="#fdecea" stroke="#f2b8b3" stroke-width="1.5" />
+<text x="722" y="232" font-size="13" fill="#a8302a" font-weight="800" text-anchor="start">✖ 저장 거절</text>
+<text x="722" y="252" font-size="13" fill="#a8302a" font-weight="700" text-anchor="start" class="m">CHECK constraint failed: amount > 0</text>
+<rect x="36" y="276" width="420" height="52" rx="12" fill="#fafbfc" stroke="#d7e2eb" stroke-width="1.5" />
+<text x="54" y="298" font-size="14.5" fill="#15324a" font-weight="800" text-anchor="start">없는 회원 999번의 거래</text>
+<text x="54" y="318" font-size="12.5" fill="#4b647a" font-weight="400" text-anchor="start" class="m">member_id = 999</text>
+<path d="M462 302 L540 302" stroke="#d1453b" stroke-width="2.5" fill="none" class="flow" marker-end="url(#ah)"/>
+<rect x="548" y="282" width="104" height="40" rx="20" fill="#d1453b" stroke="none" stroke-width="1.5" />
+<text x="600" y="308" font-size="15" fill="#fff" font-weight="800" text-anchor="middle">FK</text>
+<path d="M656 302 L700 302" stroke="#d1453b" stroke-width="2" fill="none"/>
+<rect x="704" y="276" width="460" height="52" rx="12" fill="#fdecea" stroke="#f2b8b3" stroke-width="1.5" />
+<text x="722" y="298" font-size="13" fill="#a8302a" font-weight="800" text-anchor="start">✖ 저장 거절</text>
+<text x="722" y="318" font-size="13" fill="#a8302a" font-weight="700" text-anchor="start" class="m">FOREIGN KEY constraint failed</text>
+<rect x="36" y="352" width="548" height="76" rx="12" fill="#f2faf8" stroke="#139a8f" stroke-width="2" />
+<text x="54" y="380" font-size="15" fill="#0f6f66" font-weight="800" text-anchor="start">고치는 법: 부모를 먼저 넣기</text>
+<text x="54" y="406" font-size="13.5" fill="#33506a" font-weight="400" text-anchor="start">회원 11번을 members에 넣은 뒤 같은 거래를 넣으면 통과</text>
+<rect x="616" y="352" width="548" height="76" rx="12" fill="#fff8eb" stroke="#e8871e" stroke-width="2" />
+<text x="634" y="380" font-size="15" fill="#9a5208" font-weight="800" text-anchor="start"><tspan class="m">PRAGMA foreign_keys = ON</tspan> 이 스위치를 켜야 FK가 작동</text>
+<text x="634" y="406" font-size="13.5" fill="#33506a" font-weight="400" text-anchor="start">SQLite는 연결할 때마다 켜야 함 · 끄고 넣으면 999번도 그대로 저장됨</text>
+</svg>

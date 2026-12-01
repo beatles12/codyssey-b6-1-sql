@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="B6-1 한눈에 보기: schema.sql, data.sql, queries.sql, results 네 단계와 SQL 15개 구성">
+<defs><style>
+text{font-family:Pretendard,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR',sans-serif}
+.m{font-family:Consolas,'D2Coding','Cascadia Mono','Noto Sans Mono CJK KR',monospace}
+.h{font-size:18px;font-weight:800;fill:#15324a}
+.t{font-size:14px;fill:#4b647a}
+.s{font-size:14px;font-weight:700}
+.flow{stroke-dasharray:9 7;animation:dash 1.1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-16}}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+</style>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8aa1b5"/></marker>
+<marker id="ahw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fe3d6"/></marker>
+</defs>
+
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11304a"/><stop offset="1" stop-color="#1b5d70"/></linearGradient></defs>
+<rect width="1200" height="500" rx="26" fill="url(#bg)"/>
+<circle cx="1110" cy="40" r="160" fill="#fff" opacity=".05"/>
+<text x="56" y="66" font-size="15" fill="#bfe3ef" font-weight="800" text-anchor="start" letter-spacing="3">CODYSSEY B6-1 · SQLITE · SQL</text>
+<text x="56" y="116" font-size="38" fill="#fff" font-weight="800" text-anchor="start">용돈기입장을 서랍 4개로 나눠 담고,</text>
+<text x="56" y="164" font-size="38" fill="#fff" font-weight="800" text-anchor="start">SQL 15개로 <tspan fill="#9fe3d6">찾고 · 잇고 · 계산합니다</tspan></text>
+<rect x="56" y="214" width="250" height="150" rx="16" fill="#ffffff" stroke="none" stroke-width="1.5" opacity=".97"/>
+<text x="78" y="256" font-size="26" fill="#139a8f" font-weight="800" text-anchor="start">①</text>
+<text x="114" y="255" font-size="20" fill="#15324a" font-weight="800" text-anchor="start">서랍 만들기</text>
+<rect x="78" y="274" width="206" height="32" rx="8" fill="#eef4f8" stroke="none" stroke-width="1.5" />
+<text x="181.0" y="296" font-size="16" fill="#15324a" font-weight="700" text-anchor="middle" class="m">schema.sql</text>
+<text x="78" y="338" font-size="14" fill="#4b647a" font-weight="400" text-anchor="start">테이블 4개 · PK/FK · 규칙</text>
+<path d="M309 289.0 L331 289.0" stroke="#9fe3d6" stroke-width="3" fill="none" class="flow" marker-end="url(#ahw)"/>
+<rect x="334" y="214" width="250" height="150" rx="16" fill="#ffffff" stroke="none" stroke-width="1.5" opacity=".97"/>
+<text x="356" y="256" font-size="26" fill="#139a8f" font-weight="800" text-anchor="start">②</text>
+<text x="392" y="255" font-size="20" fill="#15324a" font-weight="800" text-anchor="start">물건 넣기</text>
+<rect x="356" y="274" width="206" height="32" rx="8" fill="#eef4f8" stroke="none" stroke-width="1.5" />
+<text x="459.0" y="296" font-size="16" fill="#15324a" font-weight="700" text-anchor="middle" class="m">data.sql</text>
+<text x="356" y="338" font-size="14" fill="#4b647a" font-weight="400" text-anchor="start">테이블마다 10행 · 부모 먼저</text>
+<path d="M587 289.0 L609 289.0" stroke="#9fe3d6" stroke-width="3" fill="none" class="flow" marker-end="url(#ahw)"/>
+<rect x="612" y="214" width="250" height="150" rx="16" fill="#ffffff" stroke="none" stroke-width="1.5" opacity=".97"/>
+<text x="634" y="256" font-size="26" fill="#139a8f" font-weight="800" text-anchor="start">③</text>
+<text x="670" y="255" font-size="20" fill="#15324a" font-weight="800" text-anchor="start">꺼내 쓰기</text>
+<rect x="634" y="274" width="206" height="32" rx="8" fill="#eef4f8" stroke="none" stroke-width="1.5" />
+<text x="737.0" y="296" font-size="16" fill="#15324a" font-weight="700" text-anchor="middle" class="m">queries.sql</text>
+<text x="634" y="338" font-size="14" fill="#4b647a" font-weight="400" text-anchor="start">Q01~Q15 · 한 줄 설명</text>
+<path d="M865 289.0 L887 289.0" stroke="#9fe3d6" stroke-width="3" fill="none" class="flow" marker-end="url(#ahw)"/>
+<rect x="890" y="214" width="250" height="150" rx="16" fill="#ffffff" stroke="none" stroke-width="1.5" opacity=".97"/>
+<text x="912" y="256" font-size="26" fill="#139a8f" font-weight="800" text-anchor="start">④</text>
+<text x="948" y="255" font-size="20" fill="#15324a" font-weight="800" text-anchor="start">기록 남기기</text>
+<rect x="912" y="274" width="206" height="32" rx="8" fill="#eef4f8" stroke="none" stroke-width="1.5" />
+<text x="1015.0" y="296" font-size="16" fill="#15324a" font-weight="700" text-anchor="middle" class="m">results/</text>
+<text x="912" y="338" font-size="14" fill="#4b647a" font-weight="400" text-anchor="start">실행 결과 15줄 · 재실행 일치</text>
+<rect x="56" y="392" width="260" height="74" rx="14" fill="#0d2638" stroke="none" stroke-width="1.5" opacity=".55"/>
+<text x="74" y="420" font-size="16" fill="#fff" font-weight="800" text-anchor="start"><tspan fill="#9fe3d6" class="m">Q01~Q04</tspan>  찾고 고르기</text>
+<text x="74" y="448" font-size="13" fill="#bfe3ef" font-weight="400" text-anchor="start">SELECT · WHERE · ORDER BY · LIMIT</text>
+<rect x="334" y="392" width="260" height="74" rx="14" fill="#0d2638" stroke="none" stroke-width="1.5" opacity=".55"/>
+<text x="352" y="420" font-size="16" fill="#fff" font-weight="800" text-anchor="start"><tspan fill="#9fe3d6" class="m">Q05~Q08</tspan>  서랍 잇기</text>
+<text x="352" y="448" font-size="13" fill="#bfe3ef" font-weight="400" text-anchor="start">INNER JOIN · LEFT JOIN</text>
+<rect x="612" y="392" width="260" height="74" rx="14" fill="#0d2638" stroke="none" stroke-width="1.5" opacity=".55"/>
+<text x="630" y="420" font-size="16" fill="#fff" font-weight="800" text-anchor="start"><tspan fill="#9fe3d6" class="m">Q09~Q12</tspan>  묶어서 계산</text>
+<text x="630" y="448" font-size="13" fill="#bfe3ef" font-weight="400" text-anchor="start">GROUP BY · SUM · AVG · 서브쿼리</text>
+<rect x="890" y="392" width="260" height="74" rx="14" fill="#0d2638" stroke="none" stroke-width="1.5" opacity=".55"/>
+<text x="908" y="420" font-size="16" fill="#fff" font-weight="800" text-anchor="start"><tspan fill="#9fe3d6" class="m">Q13~Q15</tspan>  고치고 · 지우고 · 색인</text>
+<text x="908" y="448" font-size="13" fill="#bfe3ef" font-weight="400" text-anchor="start">UPDATE · DELETE · CREATE INDEX</text>
+</svg>
