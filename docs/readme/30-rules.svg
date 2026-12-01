@@ -36,8 +36,8 @@ text{font-family:Pretendard,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR'
 <text x="722" y="166" font-size="13" fill="#a8302a" font-weight="800" text-anchor="start">✖ 저장 거절</text>
 <text x="722" y="186" font-size="13" fill="#a8302a" font-weight="700" text-anchor="start" class="m">UNIQUE constraint failed: members.email</text>
 <rect x="36" y="210" width="420" height="52" rx="12" fill="#fafbfc" stroke="#d7e2eb" stroke-width="1.5" />
-<text x="54" y="232" font-size="14.5" fill="#15324a" font-weight="800" text-anchor="start">금액 -500원 거래</text>
-<text x="54" y="252" font-size="12.5" fill="#4b647a" font-weight="400" text-anchor="start" class="m">amount = -500</text>
+<text x="54" y="232" font-size="14.5" fill="#15324a" font-weight="800" text-anchor="start">금액 0원 거래</text>
+<text x="54" y="252" font-size="12.5" fill="#4b647a" font-weight="400" text-anchor="start" class="m">amount = 0</text>
 <path d="M462 236 L540 236" stroke="#d1453b" stroke-width="2.5" fill="none" class="flow" marker-end="url(#ah)"/>
 <rect x="548" y="216" width="104" height="40" rx="20" fill="#d1453b" stroke="none" stroke-width="1.5" />
 <text x="600" y="242" font-size="15" fill="#fff" font-weight="800" text-anchor="middle">CHECK</text>
@@ -57,7 +57,7 @@ text{font-family:Pretendard,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR'
 <text x="722" y="318" font-size="13" fill="#a8302a" font-weight="700" text-anchor="start" class="m">FOREIGN KEY constraint failed</text>
 <rect x="36" y="352" width="548" height="76" rx="12" fill="#f2faf8" stroke="#139a8f" stroke-width="2" />
 <text x="54" y="380" font-size="15" fill="#0f6f66" font-weight="800" text-anchor="start">고치는 법: 부모를 먼저 넣기</text>
-<text x="54" y="406" font-size="13.5" fill="#33506a" font-weight="400" text-anchor="start">회원 11번을 members에 넣은 뒤 같은 거래를 넣으면 통과</text>
+<text x="54" y="406" font-size="13.5" fill="#33506a" font-weight="400" text-anchor="start">회원 11번을 members에 넣은 뒤 11번을 참조하면 통과</text>
 <rect x="616" y="352" width="548" height="76" rx="12" fill="#fff8eb" stroke="#e8871e" stroke-width="2" />
 <text x="634" y="380" font-size="15" fill="#9a5208" font-weight="800" text-anchor="start"><tspan class="m">PRAGMA foreign_keys = ON</tspan> 이 스위치를 켜야 FK가 작동</text>
 <text x="634" y="406" font-size="13.5" fill="#33506a" font-weight="400" text-anchor="start">SQLite는 연결할 때마다 켜야 함 · 끄고 넣으면 999번도 그대로 저장됨</text>

@@ -22,7 +22,7 @@ text{font-family:Pretendard,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR'
 <text x="74" y="176" font-size="14" fill="#33506a" font-weight="700" text-anchor="start">거래 2번만 5,500원 → 6,000원 (바뀐 줄: 1)</text>
 <text x="74" y="202" font-size="14" fill="#33506a" font-weight="700" text-anchor="start"><tspan class="m">DELETE … WHERE id = 10</tspan> → 거래 10번만 삭제 (1줄)</text>
 <rect x="56" y="240" width="508" height="104" rx="12" fill="#fdecea" stroke="#d1453b" stroke-width="2" />
-<text x="74" y="268" font-size="15" fill="#a8302a" font-weight="800" text-anchor="start"><tspan class="m">UPDATE transactions SET memo = …</tspan>  (WHERE 없음)</text>
+<text x="74" y="268" font-size="15" fill="#a8302a" font-weight="800" text-anchor="start"><tspan class="m">UPDATE transactions SET amount = 1000</tspan>  (WHERE 없음)</text>
 <text x="74" y="294" font-size="14" fill="#a8302a" font-weight="700" text-anchor="start">남은 거래 9줄 전부가 한꺼번에 바뀜</text>
 <text x="74" y="320" font-size="13" fill="#4b647a" font-weight="400" text-anchor="start">→ 메모리 DB에서만 시험 · 원본 budget.db는 안전</text>
 <text x="56" y="376" font-size="13.5" fill="#33506a" font-weight="700" text-anchor="start">고치거나 지울 줄을 PK(id)로 정확히 집어 주는 것이 핵심입니다.</text>
