@@ -946,3 +946,34 @@ $LASTEXITCODE
 현재는 SQL 중심의 학습 프로젝트입니다. 웹 화면, 로그인, B2-1 앱과의 자동 연동, 엄격한 날짜 검증, 대용량 벤치마크는 구현 범위가 아닙니다. 제약조건을 통해 관계를 보호하고, 실제 데이터를 SQL로 조회·연결·계산할 수 있다는 것이 핵심입니다.
 
 **결론:** 흩어진 정보를 네 개의 테이블에 나누어 저장하고 PK/FK로 관계를 보호합니다. SQL로 필요한 정보를 다시 연결하거나 묶어 계산하며, 기존 기록을 안전하게 수정·삭제하고 검색에 적합한 인덱스를 적용할 수 있습니다.
+
+---
+
+## 13. 실제 실행 결과 및 검증 자료
+
+Windows PowerShell에서 원본 SQL을 실행하여 결과를 확인했습니다.
+
+| 검증 항목 | 실행 화면 |
+| --- | --- |
+| SQL 15개 전체 검증 | [실행 결과](results/01-all-sql-verification.png) |
+| 테이블 구조 및 제약조건 | [실행 결과](results/02-schema-constraints.png) |
+| 기본 조회 Q01~Q04 | [실행 결과](results/03-basic-select.png) |
+| JOIN Q05~Q08 | [실행 결과](results/04-join.png) |
+| 집계 및 서브쿼리 Q09~Q12 | [실행 결과](results/05-aggregate-subquery.png) |
+| 수정·삭제·인덱스 Q13~Q15 | [실행 결과](results/06-update-delete-index.png) |
+| 추가 SQL 및 미니 리포트 | [실행 결과](results/07-bonus-report.png) |
+
+### 전체 SQL 검증 결과
+
+![SQL 15개 실행 검증](results/01-all-sql-verification.png)
+
+### 테이블 구조 및 데이터 무결성 검증
+
+![테이블 구조 및 제약조건 검증](results/02-schema-constraints.png)
+
+### 검증 기록
+
+- [SQL 15개 실행 결과 텍스트](results/sql-results.txt)
+- [실제 실행 및 무결성 검증 로그](results/validation-log.txt)
+
+모든 시연은 독립된 임시 메모리 데이터베이스에서 실행하므로 기존 데이터베이스와 원본 SQL은 변경되지 않습니다.
